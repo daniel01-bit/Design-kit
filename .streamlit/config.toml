@@ -1,0 +1,50 @@
+# designkit theme. Colours come from designkit/tokens.py.
+# tests/test_config_sync.py fails if the two drift apart, so edit both together.
+# [theme.light] / [theme.dark] need a recent Streamlit; older versions warn and ignore them.
+
+[theme]
+# IBM Plex Sans Thai covers Thai + Latin. If the font fails to load, delete this line.
+font = "IBM Plex Sans Thai:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap"
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+baseRadius = "0.5rem"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+showSidebarBorder = true
+linkUnderline = false
+
+[theme.light]
+primaryColor = "#2370cd"
+backgroundColor = "#f9f9f9"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#191919"
+borderColor = "#e3e3e3"
+linkColor = "#1b64be"
+dataframeBorderColor = "#e3e3e3"
+dataframeHeaderBackgroundColor = "#f3f3f4"
+greenTextColor = "#006c10"
+redTextColor = "#b3261e"
+chartCategoricalColors = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
+chartSequentialColors = ["#cce3fd", "#b6d5f8", "#9dc8f7", "#84b9f3", "#6aabf1", "#519ced", "#257de0", "#1b64be", "#0f4a96", "#0e3d7e"]
+
+[theme.light.sidebar]
+backgroundColor = "#ffffff"
+
+[theme.dark]
+primaryColor = "#2370cd"
+backgroundColor = "#0b0b0b"
+secondaryBackgroundColor = "#191919"
+textColor = "#efefef"
+borderColor = "#303030"
+linkColor = "#519ced"
+dataframeBorderColor = "#303030"
+dataframeHeaderBackgroundColor = "#222222"
+greenTextColor = "#53c556"
+redTextColor = "#f07a7a"
+chartCategoricalColors = ["#338ced", "#e76624", "#00a888", "#d28e05", "#e24d8b", "#0aac23", "#9887ef", "#eb6263"]
+chartSequentialColors = ["#cce3fd", "#b6d5f8", "#9dc8f7", "#84b9f3", "#6aabf1", "#519ced", "#257de0", "#1b64be", "#0f4a96", "#0e3d7e"]
+
+[theme.dark.sidebar]
+backgroundColor = "#191919"
+
+[client]
+toolbarMode = "minimal"
